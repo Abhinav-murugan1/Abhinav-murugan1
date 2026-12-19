@@ -1,169 +1,61 @@
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=32&duration=1800&pause=400&color=A855F7&center=true&vCenter=true&width=700&height=90&lines=ABHINAV+MURUGAN" alt="Abhinav Murugan" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=800&color=C084FC&center=true&vCenter=true&width=700&height=40&lines=MCA+Student+%7C+Full+Stack+Developer;Building+Scalable+Web+Applications+%26+Interactive+UI+Systems;Turning+Complex+Ideas+Into+Clean+Digital+Experiences" alt="Typing SVG" />
-
-<br/>
-<br/>
-
-<a href="https://abhinavmurugan.netlify.app" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-abhinavmurugan.com-7C3AED?style=for-the-badge&logoColor=white" alt="Portfolio"/>
-</a>
-
-&nbsp;
-
-<a href="mailto:abhinavmurugan848@gmail.com">
-  <img src="https://img.shields.io/badge/Email-abhinavmurugan848-111827?style=for-the-badge&logo=gmail&logoColor=A855F7&labelColor=1F2937&color=7C3AED" alt="Email"/>
-</a>
-
-<br/>
-<br/>
-</div>
-
----
-
-# About Me
-
-<blockquote>
-  <p align="center">
-    <i>"Transforming complex systems into clean, interactive digital experiences."</i>
-  </p>
-</blockquote>
-
-I’m currently pursuing a Master of Computer Applications (MCA), with a strong foundation in Data Structures, Database Management Systems, Object-Oriented Programming, Computer Networks, Operating Systems, and Software Engineering.
-
-I specialize in building scalable web applications with a strong focus on performance, clean architecture, and pixel-perfect frontend experiences. I enjoy bridging modern UI/UX design with structured software engineering principles.
-
-- **Academic Background:** BCA graduate currently pursuing MCA at SCMS School of Technology & Management.
-- **Specializing In:** Full-stack web development, responsive UI systems, and database-driven applications.
-- **Design Philosophy:** Minimal interfaces, fluid interactions, accessibility, and performance-first engineering.
-
-<br/>
-
----
-
-# Tech Stack
-
-### Frontend & UI Engineering
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,nextjs&theme=dark" />
+<h1 align="center"><img src="./kyoto.gif" width="100%" alt="Abhinav Murugan in a Kyoto dusk scene with falling cherry blossoms"></h1>
+<p align="center">
+  Full-stack developer · MCA student at DY Patil University
+</p>
+<p align="center">
+  <a href="https://abhinavmurugan.netlify.app/">Portfolio</a> &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/abhinav-murugan/">LinkedIn</a> &nbsp; / &nbsp;
+  <a href="mailto:abhinavmurugan848@gmail.com">Email</a>
 </p>
 
-### Backend & Databases
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=php,nodejs,postgres,mysql,firebase,prisma&theme=dark" />
-</p>
+I’m Abhinav, a full-stack developer with a soft spot for interaction design. I enjoy figuring out why an interface feels right, whether it’s the timing of a transition or how quickly a screen responds on a slow connection.
 
-### Tools & Workflow
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman&theme=dark" />
-</p>
+I work across web and mobile, and I’m especially curious about computer graphics, automation, and how AI can help me debug code.
 
-<br/>
+<h2><img src="./web.svg" width="100%" alt="Web and mobile projects"></h2>
 
----
+**[Whyzo Creatives](https://github.com/Abhinav-murugan1/Whyzo-Creatives)** · [Visit the studio](https://whyzocreatives.com/)  
+A WebGL portfolio where each photographer and filmmaker can share their own gallery.  
+`React` `Three.js` `React Three Fiber` `GSAP` `Cloudinary`
 
-# Featured Projects
+**Pet Adoption App** · Mobile  
+Adopters and shelter teams can message each other in the app. Each role has its own tools for managing the adoption process.  
+`React Native` `TypeScript` `Expo` `Firebase`
 
-<div align="center">
+**[Sankalpa Events](https://github.com/Abhinav-murugan1/sankalpa-events-master)** · [Visit the site](https://www.sankalpaevents.in/)  
+An event planning site where visitors can browse past events and send an inquiry.  
+`TypeScript` `React` `Tailwind CSS` `EmailJS`
 
-<table>
-<tr>
+**Online Salon Management** · Web  
+Customers can book appointments online. Salon staff can manage bookings, customer records, and service promotions.  
+`PHP` `MySQL` `JavaScript` `HTML` `CSS`
 
-<td width="50%" valign="top">
+**[Personal portfolio](https://github.com/Abhinav-murugan1/Portfolio)** · [Visit my portfolio](https://abhinavmurugan.netlify.app/)  
+My home on the web for projects and experiments with motion and page transitions.  
+`TypeScript` `TanStack Router` `Framer Motion` `Netlify`
 
-## Sankalpa Events
+<h2><img src="./tools.svg" width="100%" alt="Video tools"></h2>
 
-A modern event management platform focused on responsiveness, smooth animations, dynamic galleries, and conversion-focused user experiences.
+### [Snap Ninja](https://github.com/Abhinav-murugan1/Snap-Ninja)
 
-### Tech Stack
-![React](https://img.shields.io/badge/React-111827?style=flat-square&logo=react)
-![TypeScript](https://img.shields.io/badge/TypeScript-7C3AED?style=flat-square&logo=typescript&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-A855F7?style=flat-square&logo=prisma&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-111827?style=flat-square&logo=tailwind-css)
+Find highlights in a recording or live stream using audio peaks or bursts of chat activity. Trim the clip, add word-by-word captions, and keep faces in frame when cropping to vertical.
 
-</td>
+`Python` `Flask` `OpenCV` `faster-whisper` `FFmpeg` · [See the editor](https://github.com/Abhinav-murugan1/Snap-Ninja#screenshots)
 
-<td width="50%" valign="top">
+### [Aria](https://github.com/Abhinav-murugan1/Aria)
 
-## Pet Adoption Application
+Turn a script into a narrated video with a coding agent. Aria uses the timing of each spoken word to cue captions, music, and 3D scenes. It checks the final render for clipped text and audio levels.
 
-A cross-platform mobile application built using React Native and Expo with role-based authentication, Firebase integration, and scalable backend architecture.
+`Python` `React` `TypeScript` `Chatterbox` `Tone.js` · [Explore the showcase source](https://github.com/Abhinav-murugan1/Aria/tree/main/examples/showcase)
 
-### Tech Stack
-![React Native](https://img.shields.io/badge/React_Native-A855F7?style=flat-square&logo=react&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-111827?style=flat-square&logo=firebase)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-7C3AED?style=flat-square&logo=postgresql&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-A855F7?style=flat-square&logo=typescript&logoColor=white)
+<h2><img src="./stack.svg" width="100%" alt="My stack"></h2>
 
-</td>
+<img src="./languages.svg" width="100%" alt="JavaScript, TypeScript, Python, C, C++, HTML, CSS, React, Next.js, Tailwind CSS, Vite, Three.js, Framer Motion, React Native, Expo, Node.js, PHP, Flask, REST APIs, Firebase, SQL, PostgreSQL, MySQL, MongoDB, Prisma, Git, GitHub, VS Code, Postman and Figma">
 
-</tr>
-
-<tr>
-
-<td width="50%" valign="top">
-
-## Online Salon Management System
-
-A database-driven salon management platform with appointment scheduling, customer management, and promotional workflow automation.
-
-### Tech Stack
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-111827?style=flat-square&logo=javascript)
-
-</td>
-
-<td width="50%" valign="top">
-
-## Portfolio Website
-
-A high-performance developer portfolio featuring interactive animations, responsive layouts, custom UI systems, and immersive transitions.
-
-### Tech Stack
-![React](https://img.shields.io/badge/React-111827?style=flat-square&logo=react)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-A855F7?style=flat-square&logo=tailwind-css)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-7C3AED?style=flat-square&logo=framer)
-![Netlify](https://img.shields.io/badge/Netlify-111827?style=flat-square&logo=netlify)
-
-</td>
-
-</tr>
-</table>
-
-</div>
-
-<br/>
-
----
-
-# GitHub Analytics
-
-<div align="center">
-
-
-
-<br/><br/>
-
-<img src="https://github-readme-streak-stats-eight.vercel.app/?user=Abhinav-murugan1&theme=tokyonight&hide_border=true&border_radius=12" />
-
-<br/><br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Abhinav-murugan1&theme=tokyo-night&hide_border=true&radius=12" />
-
-</div>
-
-
-### Connect With Me
+<h2><img src="./contact.svg" width="100%" alt="Contact"></h2>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/abhinav-murugan/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=A855F7" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/Abhinav-murugan1" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=A855F7" />
-  </a>
+  <a href="mailto:abhinavmurugan848@gmail.com">abhinavmurugan848@gmail.com</a><br>
+  <a href="https://www.instagram.com/ninjavlr/">Instagram · @ninjavlr</a> &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/abhinav-murugan/">LinkedIn</a>
 </p>
